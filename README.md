@@ -1,4 +1,4 @@
-# ✅ Creación de Casos de Prueba con Azure DevOps
+# Creación de Casos de Prueba con MCP Azure DevOps
 
 <div align="center">
   <img src="https://img.icons8.com/fluency/96/artificial-intelligence.png" alt="AI Icon" width="64" height="64">
