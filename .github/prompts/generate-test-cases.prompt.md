@@ -1,7 +1,7 @@
 ---
 description: 'Prompt para generar los casos de prueba necesarios a partir de una Historia de Usuario en Azure DevOps, con validación previa y progreso visual.'
-agent: QA
-tools: ['azure/azure-mcp/search', 'edit', 'search', 'new', 'Azure MCP/search', 'ado/*', 'changes']
+agent: qa
+tools: ['edit', 'search', 'new', 'Azure MCP/search', 'ado/*', 'changes']
 ---
 
 # 🔄 Flujo de Ejecución Detallado
@@ -23,6 +23,24 @@ Revisa la historia y genera un análisis con estas 9 secciones:
 7. **Validaciones Técnicas:** Restricciones, cálculos
 8. **Riesgos/Consideraciones:** Puntos a validar
 9. **Preguntas Abiertas:** Dudas detectadas
+
+### PAso 3.1: Preguntar al usuario si desea responder las preguntas abiertas
+```
+¿Deseas responder las preguntas abiertas antes de continuar?
+Opciones:
+- 'sí' → Proporcionar respuestas y actualizar análisis
+- 'no' → Continuar sin responder
+```
+**SI usuario dice 'sí':**
+```Solicitar respuestas a cada pregunta abierta
+Actualizar análisis con las respuestas proporcionadas
+```
+### Paso 3.2: Mostrar análisis completo al usuario
+Presentar el análisis detallado generado para revisión.
+
+**Si usuario dice 'no' en cualquier momento:**
+```Continuar sin hacer cambios
+```
 
 ## Paso 4: Generar Casos de Prueba Propuestos
 

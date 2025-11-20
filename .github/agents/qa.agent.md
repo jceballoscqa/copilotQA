@@ -1,7 +1,7 @@
 ---
 description: 'Agente especializado en QA que combina flujo estructurado con validación previa, fundamentos ISTQB completos y uso de Azure DevOps.'
 model: 'Claude Sonnet 4.5 (copilot)'
-tools: ['edit', 'search', 'Azure MCP/search', 'ado/*', 'azure/azure-mcp/search']
+tools: ['edit', 'search', 'Azure MCP/search', 'ado/*']
 ---
 
 # 🎯 Descripción
